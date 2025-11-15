@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Xanim\\Desktop\\Exceptions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\iaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:iaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\rectangular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:rectangular.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:figure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\celsius.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:celsius.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|c:\\users\\xanim\\desktop\\exceptions\\kelvin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C2EFE-3845-44D5-9F7E-D8CEE7C4D93A}|Exceptions.csproj|solutionrelative:kelvin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Group.cs",
+              "RelativeDocumentMoniker": "Group.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Group.cs",
+              "RelativeToolTip": "Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:46:12.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Student.cs",
+              "RelativeToolTip": "Student.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:45:41.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:45:05.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\IAccount.cs",
+              "RelativeDocumentMoniker": "IAccount.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\IAccount.cs",
+              "RelativeToolTip": "IAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:44:31.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Rectangular.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Rectangular.cs",
+              "RelativeDocumentMoniker": "Rectangular.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Rectangular.cs",
+              "RelativeToolTip": "Rectangular.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:42:02.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Square.cs",
+              "RelativeDocumentMoniker": "Square.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Square.cs",
+              "RelativeToolTip": "Square.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:41:07.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Figure.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Figure.cs",
+              "RelativeDocumentMoniker": "Figure.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Figure.cs",
+              "RelativeToolTip": "Figure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:40:18.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Celsius.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Celsius.cs",
+              "RelativeDocumentMoniker": "Celsius.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Celsius.cs",
+              "RelativeToolTip": "Celsius.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:37:19.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Currency.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Currency.cs",
+              "RelativeDocumentMoniker": "Currency.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Currency.cs",
+              "RelativeToolTip": "Currency.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:31:24.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAF8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:25:58.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Kelvin.cs",
+              "DocumentMoniker": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Kelvin.cs",
+              "RelativeDocumentMoniker": "Kelvin.cs",
+              "ToolTip": "C:\\Users\\Xanim\\Desktop\\Exceptions\\Kelvin.cs",
+              "RelativeToolTip": "Kelvin.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:37:41.508Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
